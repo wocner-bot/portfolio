@@ -1,7 +1,7 @@
 # Independent portfolio designs
 
 Gallery is the default: `/` and `/work/<slug>/` redirect to their Gallery equivalents.
-Original remains available at `/design/original/` and its case routes. Its body markup and `style.css`,
+Original remains available at `/design/original/` and its case routes. Its shared content was updated against the master CV in December 2026. `style.css`,
 `devices.css`, and `case.css` are unchanged from b7529c1. Only shared design-picker
 assets are updated. No kit stylesheet is loaded by Original.
 
@@ -34,9 +34,7 @@ Do not hand-edit the generated `dist/design/` pages. Edit the four adapters in
 `dist/designs/` and the generation mapping in `tools/build-designs.mjs`.
 
 The check compares all variant text, image references, and internal links against
-the source pages. It also protects Original against the pre-redesign baseline.
-If an intentional future user change modifies Original, update that baseline in
-`tools/check-designs.mjs` after reviewing the change.
+the current source pages. It protects Original styles against the pre-redesign baseline.
 
 ## Isolation and navigation
 

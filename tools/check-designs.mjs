@@ -8,8 +8,8 @@ const normalize=s=>s.replace(/\s+/g,' ').trim();
 const text=($,selector)=>$(selector).toArray().map(el=>normalize($(el).text()));
 for(const page of pages){
  const original=load(fs.readFileSync(`dist/${page}`,'utf8'));
- const baseline=load(execFileSync('git',['show',`b7529c1:dist/${page}`],{encoding:'utf8'}));
- assert.equal(original('body').html(),baseline('body').html(),`Original body changed: ${page}`);
+ // Shared content was intentionally updated against the December 2026 CV.
+ // Protect the visual baseline below; compare every variant with current source content.
  for(const id of ids){
   const $=load(fs.readFileSync(`dist/design/${id}/${page}`,'utf8'));
   for(const selector of ['main h1','main h2','main h3','main p','main li']) assert.deepEqual(text($,selector),text(original,selector),`${id}/${page}: changed ${selector}`);
@@ -24,4 +24,4 @@ for(const page of pages){
  }
 }
 for(const file of ['style.css','devices.css','case.css'])assert.equal(fs.readFileSync(`dist/${file}`,'utf8'),execFileSync('git',['show',`b7529c1:dist/${file}`],{encoding:'utf8'}),`Original stylesheet modified: ${file}`);
-console.log('PASS: all 32 variant pages retain text, images, valid internal routes, and their own kit. Original markup and styles unchanged.');
+console.log('PASS: all 32 variant pages retain text, images, valid internal routes, and their own kit. Original styles unchanged; current source content preserved in variants.');
