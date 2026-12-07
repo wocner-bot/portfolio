@@ -18,4 +18,4 @@ Content sources remain `dist/index.html`, `build-cases.py` and `templates/`.
 Gallery styling is in `dist/designs/gallery.css`, with shared rules in
 `dist/designs/common.css` and `dist/positioning.css`.
 Generated pages in `dist/design/gallery/` should not be edited by hand.
-Render serves the committed `dist` directory. It is currently suspended for billing.
+The Greenargus server serves `dist` at wocnerg.greenargus.org; initial DNS setup is pending. See `deploy/greenargus/README.md`. Render remains suspended for billing.

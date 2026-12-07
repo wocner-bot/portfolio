@@ -1,0 +1,5 @@
+wocnerg.greenargus.org {
+    encode zstd gzip
+    root * /var/www/wocnerg/current
+    file_server
+}

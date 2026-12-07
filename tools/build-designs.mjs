@@ -26,7 +26,7 @@ for(const [id,d] of Object.entries(designs)) for(const page of pages){
  $('head').append(`<link rel="stylesheet" href="/vendor/${id}.css"><link rel="stylesheet" href="/designs/common.css?v=1"><link rel="stylesheet" href="/designs/${id}.css?v=${id === 'gallery' ? 3 : 1}">`);
  // Gallery is the only site; do not load the former picker.
  $('link[href^="/themes.css"],script[src^="/themes.js"]').remove();
- $('head').append(`<link rel="canonical" href="https://wocnerg-portfolio.onrender.com/${page==='index.html'?'':page.replace('index.html','')}">`);
+ $('head').append(`<link rel="canonical" href="https://wocnerg.greenargus.org/${page==='index.html'?'':page.replace('index.html','')}">`);
  $('title').text($('title').text()+` · ${d.kit}`);
  $('.header').removeClass('header').addClass('v-header');
  $('.contact-nav,.hero-work-link,.case-button').addClass(d.button).addClass('v-button');
@@ -59,6 +59,6 @@ for (const id of ['original','studio','editorial','bold']) for (const page of pa
  const target='/design/gallery/'+(page==='index.html'?'':page.replace('index.html',''));
  const out=path.join(dist,'design',id,page);
  fs.mkdirSync(path.dirname(out),{recursive:true});
- fs.writeFileSync(out,`<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Portfolio</title><link rel="canonical" href="https://wocnerg-portfolio.onrender.com${target}"><script>location.replace(${JSON.stringify(target)}+location.search+location.hash);</script><noscript><meta http-equiv="refresh" content="0;url=${target}"></noscript></head><body><a href="${target}">Continue to portfolio</a></body></html>`);
+ fs.writeFileSync(out,`<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Portfolio</title><link rel="canonical" href="https://wocnerg.greenargus.org${target}"><script>location.replace(${JSON.stringify(target)}+location.search+location.hash);</script><noscript><meta http-equiv="refresh" content="0;url=${target}"></noscript></head><body><a href="${target}">Continue to portfolio</a></body></html>`);
 }
 console.log('Old design routes now redirect to Gallery.');
