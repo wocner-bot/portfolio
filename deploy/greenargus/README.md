@@ -15,7 +15,7 @@ The original Greenargus, VPN and app routes were preserved. Caddy configuration
 validation and reload succeeded. Both greenargus.org and app.greenargus.org returned
 HTTP 200 after the change.
 
-## DNS needed before public access
+## DNS and HTTPS — live
 
 Cloudflare zone: `greenargus.org`
 
@@ -25,9 +25,10 @@ Cloudflare zone: `greenargus.org`
 - Proxy: DNS only for initial certificate issuance
 - TTL: Auto
 
-As of this deployment the hostname returns NXDOMAIN. Cloudflare login is required
-to add the record. Caddy is configured for automatic HTTPS and retries certificate
-issuance. After DNS is visible, verify TLS and all Gallery routes publicly.
+On 2026-12-07 the Cloudflare A record was added and public DNS resolution verified.
+Caddy issued the HTTPS certificate. Root navigation opens Gallery; all seven Gallery
+case routes, the stylesheet and CV download returned HTTP 200 with TLS verification enabled.
+The published homepage was also verified in the browser.
 
 ## Future updates
 
