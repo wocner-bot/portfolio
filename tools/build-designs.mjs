@@ -3,10 +3,7 @@ import path from 'node:path';
 import {load} from 'cheerio';
 const dist='dist';
 const designs={
- studio:{kit:'Bootstrap',css:'bootstrap/dist/css/bootstrap.min.css',card:'card',body:'card-body',button:'btn btn-primary',tag:'badge rounded-pill text-bg-light',font:'inter'},
- editorial:{kit:'Bulma',css:'bulma/css/bulma.min.css',card:'card',body:'card-content',button:'button is-dark',tag:'tag is-light',font:'newsreader'},
  gallery:{kit:'UIkit',css:'uikit/dist/css/uikit.min.css',card:'uk-card uk-card-secondary',body:'uk-card-body',button:'uk-button uk-button-default',tag:'uk-label',font:'manrope'},
- bold:{kit:'Semantic UI',css:'semantic-ui-css/semantic.min.css',card:'ui fluid card',body:'content',button:'ui black button',tag:'ui label',font:'space-grotesk'}
 };
 fs.mkdirSync('dist/vendor',{recursive:true});
 fs.mkdirSync('dist/fonts',{recursive:true});
@@ -27,9 +24,8 @@ for(const [id,d] of Object.entries(designs)) for(const page of pages){
  $('html').attr('data-design',id).attr('data-theme','light'); // Bulma's light scheme is explicit.
  $('body').addClass('variant');
  $('head').append(`<link rel="stylesheet" href="/vendor/${id}.css"><link rel="stylesheet" href="/designs/common.css?v=1"><link rel="stylesheet" href="/designs/${id}.css?v=${id === 'gallery' ? 3 : 1}">`);
- // Keep the picker isolated from each framework's reset and generic button rules.
- $('link[href^="/themes.css"]').remove();
- $('head').append('<link rel="stylesheet" href="/themes.css?v=5">');
+ // Gallery is the only site; do not load the former picker.
+ $('link[href^="/themes.css"],script[src^="/themes.js"]').remove();
  $('head').append(`<link rel="canonical" href="https://wocnerg-portfolio.onrender.com/${page==='index.html'?'':page.replace('index.html','')}">`);
  $('title').text($('title').text()+` · ${d.kit}`);
  $('.header').removeClass('header').addClass('v-header');
@@ -56,14 +52,13 @@ for(const [id,d] of Object.entries(designs)) for(const page of pages){
  $('a[href]').each((_,el)=>{const a=$(el),href=a.attr('href');if(href.startsWith('/')&&!href.startsWith('//')&&!href.startsWith('/assets/')) a.attr('href',`/design/${id}${href}`);});
  const out=path.join(dist,'design',id,page);fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,$.html());
 }
-console.log(`Built ${pages.length*Object.keys(designs).length} pages with four independent UI kits.`);
+console.log(`Built ${pages.length} Gallery pages.`);
 
-// Preserve the original site at an explicit route while public entry URLs use Gallery.
-for (const page of pages) {
- const $=load(fs.readFileSync(path.join(dist,page),'utf8'));
- $('a[href]').each((_,el)=>{const a=$(el),href=a.attr('href');if(href.startsWith('/')&&!href.startsWith('//')&&!href.startsWith('/assets/')) a.attr('href','/design/original'+href);});
- const out=path.join(dist,'design/original',page);
+// Old design bookmarks lead to the same page in Gallery, including its anchor.
+for (const id of ['original','studio','editorial','bold']) for (const page of pages) {
+ const target='/design/gallery/'+(page==='index.html'?'':page.replace('index.html',''));
+ const out=path.join(dist,'design',id,page);
  fs.mkdirSync(path.dirname(out),{recursive:true});
- fs.writeFileSync(out,$.html());
+ fs.writeFileSync(out,`<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Portfolio</title><link rel="canonical" href="https://wocnerg-portfolio.onrender.com${target}"><script>location.replace(${JSON.stringify(target)}+location.search+location.hash);</script><noscript><meta http-equiv="refresh" content="0;url=${target}"></noscript></head><body><a href="${target}">Continue to portfolio</a></body></html>`);
 }
-console.log('Preserved 8 Original pages at /design/original/.');
+console.log('Old design routes now redirect to Gallery.');
