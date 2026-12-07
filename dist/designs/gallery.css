@@ -8,9 +8,9 @@
 .variant .work .project-image:is(.marketing,.pricing,.cargo,.sound-stream)>img,
 .variant .work .project-image:is(.marketing,.pricing,.cargo,.sound-stream)>.phone-pair{display:none}
 .variant .work .project-image:is(.marketing,.pricing,.cargo,.sound-stream)::before{content:none;backdrop-filter:none;-webkit-backdrop-filter:none}
-.variant .work .project-image.marketing{--cover-art:url('/assets/hero-beeline-marketing-generated.jpg')}
-.variant .work .project-image.pricing{--cover-art:url('/assets/hero-beeline-pricing-generated.jpg')}
-.variant .work .project-image.cargo{--cover-art:url('/assets/hero-cargo-monitoring-generated.jpg')}
-.variant .work .project-image.sound-stream{--cover-art:url('/assets/hero-sound-stream-generated.jpg')}
+.variant .work .project-image.marketing{--cover-art:url('/assets/hero-beeline-marketing-generated.webp')}
+.variant .work .project-image.pricing{--cover-art:url('/assets/hero-beeline-pricing-generated.webp')}
+.variant .work .project-image.cargo{--cover-art:url('/assets/hero-cargo-monitoring-generated.webp')}
+.variant .work .project-image.sound-stream{--cover-art:url('/assets/hero-sound-stream-generated.webp')}
 .variant .work .project-image:is(.marketing,.pricing,.cargo,.sound-stream){background-image:linear-gradient(180deg,rgba(5,9,15,.65),rgba(5,9,15,.18) 25%,rgba(5,9,15,.06) 55%,rgba(5,9,15,.15)),var(--cover-art);background-size:cover;background-position:center}
 .variant .work .project-image:is(.marketing,.pricing,.cargo,.sound-stream) .image-top{text-shadow:0 1px 6px #0009}

@@ -23,7 +23,9 @@ for(const page of pages){
   }
  }
 }
-for(const file of ['style.css','devices.css','case.css'])assert.equal(fs.readFileSync(`dist/${file}`,'utf8'),execFileSync('git',['show',`b7529c1:dist/${file}`],{encoding:'utf8'}),`Original stylesheet modified: ${file}`);
+const imageMap=JSON.parse(fs.readFileSync('tools/image-optimization.json','utf8'));
+const optimizedPaths=s=>imageMap.reduce((text,item)=>text.replaceAll(item.original,item.optimized),s);
+for(const file of ['style.css','devices.css','case.css'])assert.equal(fs.readFileSync(`dist/${file}`,'utf8'),optimizedPaths(execFileSync('git',['show',`b7529c1:dist/${file}`],{encoding:'utf8'})),`Original stylesheet modified: ${file}`);
 console.log('PASS: all 8 Gallery pages retain text, images, valid internal routes, and their own kit. Original styles unchanged; current source content preserved in variants.');
 
 for(const id of ['original','studio','editorial','bold']) for(const page of pages){

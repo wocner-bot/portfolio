@@ -41,3 +41,12 @@ The published homepage was also verified in the browser.
 7. Verify https://wocnerg.greenargus.org and the CV download.
 
 Render is still suspended for billing; this server deployment is independent of it.
+
+## Image optimization — 2026-12-08
+
+Active release: `/var/www/wocnerg/releases/20261208-images`.
+44 raster images now use WebP: 40,399,871 → 7,705,344 bytes (80.9% smaller).
+Original files are retained for future editing. Dimensions and transparency are preserved;
+small PNG interfaces use lossless encoding, other images use quality 92.
+Run `tools/optimize-images.py` with Pillow/WebP support before rebuilding pages.
+The per-image size report is `tools/image-optimization.json`.

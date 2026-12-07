@@ -1,0 +1,266 @@
+[
+  {
+    "original": "atom-assistant-ui.png",
+    "optimized": "atom-assistant-ui.webp",
+    "before": 7135590,
+    "after": 885816
+  },
+  {
+    "original": "atom-e-mirror.png",
+    "optimized": "atom-e-mirror.webp",
+    "before": 1863154,
+    "after": 330050
+  },
+  {
+    "original": "atom-interior.jpg",
+    "optimized": "atom-interior.webp",
+    "before": 70392,
+    "after": 66156
+  },
+  {
+    "original": "atom-widget-panel.png",
+    "optimized": "atom-widget-panel.webp",
+    "before": 4101744,
+    "after": 611156
+  },
+  {
+    "original": "atom.png",
+    "optimized": "atom.webp",
+    "before": 59559,
+    "after": 39934
+  },
+  {
+    "original": "b2b-menu.jpeg",
+    "optimized": "b2b-menu.webp",
+    "before": 269356,
+    "after": 61612
+  },
+  {
+    "original": "b2b-mobile.png",
+    "optimized": "b2b-mobile.webp",
+    "before": 93682,
+    "after": 43358
+  },
+  {
+    "original": "b2b-storefront.jpeg",
+    "optimized": "b2b-storefront.webp",
+    "before": 2556243,
+    "after": 491074
+  },
+  {
+    "original": "b2b-tablet-menu.png",
+    "optimized": "b2b-tablet-menu.webp",
+    "before": 431994,
+    "after": 140776
+  },
+  {
+    "original": "beeline-detail.png",
+    "optimized": "beeline-detail.webp",
+    "before": 492922,
+    "after": 89588
+  },
+  {
+    "original": "beeline.png",
+    "optimized": "beeline.webp",
+    "before": 507175,
+    "after": 90430
+  },
+  {
+    "original": "cargo.png",
+    "optimized": "cargo.webp",
+    "before": 521321,
+    "after": 110312
+  },
+  {
+    "original": "hero-atom-generated.jpg",
+    "optimized": "hero-atom-generated.webp",
+    "before": 243785,
+    "after": 114292
+  },
+  {
+    "original": "hero-beeline-b2b-generated.jpg",
+    "optimized": "hero-beeline-b2b-generated.webp",
+    "before": 295284,
+    "after": 140640
+  },
+  {
+    "original": "hero-beeline-marketing-generated.jpg",
+    "optimized": "hero-beeline-marketing-generated.webp",
+    "before": 210522,
+    "after": 83222
+  },
+  {
+    "original": "hero-beeline-pricing-generated.jpg",
+    "optimized": "hero-beeline-pricing-generated.webp",
+    "before": 238295,
+    "after": 102794
+  },
+  {
+    "original": "hero-cargo-monitoring-generated.jpg",
+    "optimized": "hero-cargo-monitoring-generated.webp",
+    "before": 329029,
+    "after": 172670
+  },
+  {
+    "original": "hero-national-parking-generated.jpg",
+    "optimized": "hero-national-parking-generated.webp",
+    "before": 318673,
+    "after": 163348
+  },
+  {
+    "original": "hero-poster.jpg",
+    "optimized": "hero-poster.webp",
+    "before": 68962,
+    "after": 63882
+  },
+  {
+    "original": "hero-sound-stream-generated.jpg",
+    "optimized": "hero-sound-stream-generated.webp",
+    "before": 286582,
+    "after": 137174
+  },
+  {
+    "original": "iphone-18-pro-frame.png",
+    "optimized": "iphone-18-pro-frame.webp",
+    "before": 67746,
+    "after": 36006
+  },
+  {
+    "original": "marketing-audience.jpg",
+    "optimized": "marketing-audience.webp",
+    "before": 680713,
+    "after": 129838
+  },
+  {
+    "original": "marketing-campaigns.png",
+    "optimized": "marketing-campaigns.webp",
+    "before": 162670,
+    "after": 89276
+  },
+  {
+    "original": "marketing-channels.jpg",
+    "optimized": "marketing-channels.webp",
+    "before": 219729,
+    "after": 41902
+  },
+  {
+    "original": "marketing-detail.png",
+    "optimized": "marketing-detail.webp",
+    "before": 251843,
+    "after": 141344
+  },
+  {
+    "original": "marketing.png",
+    "optimized": "marketing.webp",
+    "before": 64059,
+    "after": 27928
+  },
+  {
+    "original": "parking-detail.png",
+    "optimized": "parking-detail.webp",
+    "before": 55266,
+    "after": 32736
+  },
+  {
+    "original": "parking-history.png",
+    "optimized": "parking-history.webp",
+    "before": 14356,
+    "after": 5848
+  },
+  {
+    "original": "parking-search.png",
+    "optimized": "parking-search.webp",
+    "before": 146123,
+    "after": 80700
+  },
+  {
+    "original": "parking-session.png",
+    "optimized": "parking-session.webp",
+    "before": 152627,
+    "after": 92234
+  },
+  {
+    "original": "parking-topup.png",
+    "optimized": "parking-topup.webp",
+    "before": 20125,
+    "after": 8564
+  },
+  {
+    "original": "parking.png",
+    "optimized": "parking.webp",
+    "before": 45421,
+    "after": 26382
+  },
+  {
+    "original": "portrait.png",
+    "optimized": "portrait.webp",
+    "before": 367108,
+    "after": 327578
+  },
+  {
+    "original": "pricing-detail.png",
+    "optimized": "pricing-detail.webp",
+    "before": 41689,
+    "after": 23022
+  },
+  {
+    "original": "pricing-figma-detail.png",
+    "optimized": "pricing-figma-detail.webp",
+    "before": 7166539,
+    "after": 748202
+  },
+  {
+    "original": "pricing-mobile.jpeg",
+    "optimized": "pricing-mobile.webp",
+    "before": 419998,
+    "after": 42262
+  },
+  {
+    "original": "pricing-overview.png",
+    "optimized": "pricing-overview.webp",
+    "before": 2149720,
+    "after": 319486
+  },
+  {
+    "original": "pricing.png",
+    "optimized": "pricing.webp",
+    "before": 40577,
+    "after": 19306
+  },
+  {
+    "original": "sound-stream-catalog.png",
+    "optimized": "sound-stream-catalog.webp",
+    "before": 619032,
+    "after": 162136
+  },
+  {
+    "original": "sound-stream-home.png",
+    "optimized": "sound-stream-home.webp",
+    "before": 2791815,
+    "after": 416738
+  },
+  {
+    "original": "sound-stream-library.png",
+    "optimized": "sound-stream-library.webp",
+    "before": 1479943,
+    "after": 369526
+  },
+  {
+    "original": "sound-stream-mobile-slide.png",
+    "optimized": "sound-stream-mobile-slide.webp",
+    "before": 2639000,
+    "after": 362598
+  },
+  {
+    "original": "sound-stream-new.png",
+    "optimized": "sound-stream-new.webp",
+    "before": 485863,
+    "after": 146346
+  },
+  {
+    "original": "sound-stream-typography.png",
+    "optimized": "sound-stream-typography.webp",
+    "before": 223645,
+    "after": 117102
+  }
+]
